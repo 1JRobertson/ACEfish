@@ -1,0 +1,12 @@
+ACEfish • Personal play license
+Copyright © 2026 1JRobertson. All rights reserved.
+
+You may download, install and play the official ACEfish Mac build for personal, noncommercial use, including co-op. You may keep a backup copy for that purpose.
+
+This permission covers the distributed game only. It does not grant permission to redistribute the game, sell copies, publish modified versions, host a public game service, or extract or reuse the game's code, artwork or other original assets in another project. For other uses, please obtain written permission from the rights holder.
+
+Third-party components retain their original terms. See Third Party Notices.txt, LICENSE and LICENSES.chromium.html in the app's Resources folder. This license does not limit rights under applicable law or rights granted by third parties in their own work.
+
+This preview is provided as is, without warranties to the extent permitted by law.
+
+https://github.com/1JRobertson/ACEfish
